@@ -1,0 +1,28 @@
+{
+  "about": "Our (Pitt) PDF page numbers -> image numbers of the Library of Congress scans. Each range is [first PDF page, last PDF page, image number of the first page]. PDF pages 1-4 and 595-598 (covers, endpapers, Pitt and Internet Archive sheets) are not mapped. See secondary-sources.md.",
+  "copies": {
+    "1": {
+      "item": "rbc.2015gen34953c1",
+      "ranges": [
+        [5, 6, 6],
+        [9, 235, 8],
+        [236, 594, 243]
+      ],
+      "missing_pdf_pages": [7, 8],
+      "repeat_images": {
+        "235": 232, "236": 233,
+        "237": 230, "238": 231, "239": 232, "240": 233, "241": 234, "242": 235
+      },
+      "repeat_images_about": "image number -> PDF page it shows. These are repeat photographs of PDF pages 230-235; the ranges above use images 229-234 for those pages.",
+      "verified": "running head or page opening of every image 1-608 viewed on contact sheets"
+    },
+    "2": {
+      "item": "rbc.2015gen34953c2",
+      "ranges": [
+        [5, 594, 4]
+      ],
+      "missing_pdf_pages": [],
+      "verified": "spot checks only"
+    }
+  }
+}

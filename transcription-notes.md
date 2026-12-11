@@ -14,7 +14,7 @@ Companion to the `book-of-mormon-1830-pages/` folder (one markdown file per PDF 
 
 ## 2. Conventions
 
-See `tools/transcription-spec.md`. In short: one file per PDF page starting `<!-- PDF page NNN -->`; `**Header:**` running head; `#` book titles, `## CHAPTER X.`; one paragraph per printed paragraph with `<!-- cont -->` marking a paragraph continued from the previous page; `*italic*` as printed; line-end hyphenations joined; spelling, punctuation and printer's errors kept as printed; no space before `; : ? !`; doubtful readings `<!-- uncertain: … -->`, unreadable `[illegible]`; signature marks / catchwords on a `Footer:` line.
+See `tools/transcription-spec.md`. In short: one file per PDF page starting `<!-- PDF page NNN -->`; `**Header:**` running head; `#` book titles, `## CHAPTER X.`; one paragraph per printed paragraph with `<!-- cont -->` marking a paragraph continued from the previous page; `*italic*` as printed; line-end hyphenations joined; spelling, punctuation and printer's errors kept as printed; no space before `; : ? !`; doubtful readings `<!-- uncertain: … -->`, unreadable letters or characters `◊` (one each), unreadable whole words `[illegible]`; signature marks / catchwords on a `Footer:` line.
 
 ## 3. Silent corrections and judgment calls
 
@@ -26,7 +26,7 @@ See `tools/transcription-spec.md`. In short: one file per PDF page starting `<!-
 - **Chapter headings and rules:** a thick decorative rule (dinkus) is printed above most chapter headings (1 Nephi II–VII on pp. 20, 25, 39, 42, 56, 60; 2 Nephi II, III, IV, VI, VII, IX, X, XI on pp. 70, 72, 75, 82, 87, 95, 103, 106), recorded as an HTML comment. It is **not** printed above 2 Nephi V (p. 78) or VIII (p. 90), which sit at the top of a page, so no comment is written there. The first chapter of each book has an italic summary (1 Nephi p. 9); 2 Nephi I on p. 63 has one too and no subtitle.
 - **A new book opening mid-page (p. 63):** THE SECOND BOOK OF NEPHI. begins part-way down p. 63, after the end of 1 Nephi, with a dinkus above the title, then `## CHAPTER I.` and its italic summary. The page keeps its running head (`FIRST BOOK OF NEPHI. | 59`) because the book starts mid-page.
 - **Title page (p. 5):** written as stacked centered lines with a layout comment; the display word "MOR-/MON" is joined; small caps are written as capitals; handwritten annotations (shelfmark-like numbers) are described in the comment, not transcribed. One doubt remains: the mark after the second "Lamanites" (period written).
-- **Verso (p. 6):** the scan is trimmed, so the visible fragments are written as they appear ("the", "get t", "all n", "Lor", "Clerk of the Northern District of New-Yor") and nothing is completed from memory of the copyright notice; a comment says so. "Prophesy" (as on the title page) was restored by the audit from a silent "Prophecy". "Ne-/phi", "interpre-/tation" and "me-/tioned" were joined at line ends (the last two hyphens are cut off in the scan).
+- **Verso (p. 6):** the scan is trimmed, so the visible fragments are written as they appear ("the", "get t", "all n", "Lor", "Clerk of the Northern District of New-Yor") and nothing is completed from memory of the copyright notice; a comment says so. (Since superseded: the clipped places were completed from a secondary copy, §6e.) "Prophesy" (as on the title page) was restored by the audit from a silent "Prophecy". "Ne-/phi", "interpre-/tation" and "me-/tioned" were joined at line ends (the last two hyphens are cut off in the scan).
 - **Edge-trimmed lines (pp. 142, 145):** the scan itself trims the right edge of some lines on p. 142 and the left edge of about 18 lines on p. 145. The first-pass transcriber completed the clipped letters to the "evident" word, which broke the "never complete from memory" rule; the audit rewrote those lines as the visible fragments ("he right way", "s the right way", "e cannot", "n all", "nto him", "tonement", "ign", "empt"; "pour-" + "d" joined as "pourd"). Threshold used: a letter is kept if about half or more of it is visible, slivers are dropped. This is a judgment call and the likeliest to be disputed; each page has a comment at the top.
 - **Worn type read as the expected word:** p. 145 "blaspheiny" (worn m) is written "blasphemy" and p. 151 "diiigence" is written "diligence". p. 146 "mims-/tering" is written as printed ("mimstering") with an `uncertain` comment, since the third letter might be an n.
 - **Small caps versus ordinary type:** "NOW" opening a chapter on pp. 128, 133 and 150 and "AND now" on p. 82 are ordinary capitalized type in the scan, not small caps, and are written "Now" / "And now"; "AND now" on p. 116 (Chapter XII) is small caps.
@@ -54,11 +54,12 @@ See `tools/transcription-spec.md`. In short: one file per PDF page starting `<!-
 Final totals (598 pages; compiled Markdown about 273,400 words, plain text about 270,900, sparse about 269,600 (title page + text); 1 Nephi I–VII, 2 Nephi I–XV, Jacob I–V, Enos, Jarom, Omni, Words of Mormon I, Mosiah I–XIII, Alma I–XXX, Helaman I–V, Nephi I–XIV, Nephi (second) I, Mormon I–IV, Ether I–VI, Moroni I–IX):
 
 - `uncertain` comments: 0 (the last ten, pp. 146, 247, 294, 486, 524, 528, 538, 564, 585 and 587, were resolved by the owner's review; ten others were settled earlier by the proofread and the comma/period sweep)
-- `[illegible]` marks: 0 (p. 6 is cropped by the scan edge and written as fragments, not marked)
+- `◊` (illegible letter or character) marks: 0
+- `[illegible]` (illegible word) marks: 0 (p. 6 is cropped by the scan edge and written as fragments, not marked)
 - Other explanatory comments: 130 (dinkus rules, layout, bookplate/endpaper/notice descriptions, hyphen notes, ornament notes, edge-trim notes)
 - Pages with a Footer line: 73
 
-`[illegible]` marks: none in the whole book. A by-section table has not been generated.
+`◊` and `[illegible]` marks: none in the whole book. A by-section table has not been generated.
 
 ## 5. Per-page log
 
@@ -66,7 +67,7 @@ Every flagged item as it currently stands (PDF 1–598). Dinkus rules and the la
 
 - **p. 001–004:** notes: endpaper, bookplate, blank endpaper and Internet Archive notice (descriptions in the page comments).
 - **p. 005:** uncertain: mark after the second "Lamanites" may be a period or a comma (period written).
-- **p. 006:** note: scan cropped at the edges; fragments written as visible.
+- **p. 006:** note: scan cropped at the edges; line ends completed from a secondary copy (§6e).
 - **p. 007, 008:** notes: Preface layout (double rule; folio IV and "THE AUTHOR." on p. 8).
 - **p. 018, 019:** note: small ornamental mark in the bottom margin below the last line, not text.
 - **p. 022:** uncertain: mark after "my father" may be a period rather than a comma (comma kept).
@@ -198,6 +199,450 @@ One slip found while verifying: the p. 587 edit also removed the closing `*` of 
 ## 6d. Printer's-typo catalog
 
 `printer-typos.md` lists the likely printer's typos and misspellings (about 140 occurrences: letters dropped, added, transposed or substituted, repeated syllables, run-together or doubled words, recurring misspellings, and a few name variants), each with its PDF page, printed page and context, and ends with the categories of spelling that were deliberately left out as normal or intentional (`shew`, `-eth` forms, King James-era spellings like `marvellous`, grammar of the dictated text, the Alma 11 measures). It was built from a dictionary scan of the whole compiled text (words not in `/usr/share/dict`, with an inflection-aware check), triaged by hand, and is generated by `tools/make_typo_catalog.py`. It is likely, not exhaustive: a slip that yields another real word is only caught where it was noticed. All 142 occurrences were then checked against the scan at standard size by four separate passes (110 pages): none differed from the print; three were not settled at that size and rest on the earlier zoomed audits (`utttered` p. 499, `wben` p. 577, `Mulok` p. 211).
+
+## 6e. Clipped places checked against a secondary copy
+
+The five pages where the Pitt scan cuts off letters (PDF 6, 142, 145, 558, 577) were compared with Library of Congress copy 1 (`secondary-sources.md`) by Claude Sonnet 5.5 in the main session, under the owner's rule: change a page only where Pitt is unreadable or clipped and the other copy agrees with the visible traces. Only the clipped edges (and, on p. 577, one word noticed in passing) were checked; this is not a collation of these pages.
+
+| PDF p. | LOC copy 1 image | Changes (was -> now) |
+|---|---|---|
+| 6 | 7 (copy 2 image 5 also viewed; it agrees) | "Book o" -> "Book of"; "commandment and" -> "commandment, and"; "gift an" -> "gift and"; "Moroni, an" -> "Moroni, and"; "Also which" -> "Also, which"; "the Lor" -> "the Lord"; "get t" -> "get to"; "great thing" -> "great things"; "of th Lord" -> "of the Lord"; "Jew an" -> "Jew and"; "all n tions" -> "all nations"; "condemn n" -> "condemn not"; "Christ.— B" -> "Christ.—By"; "An a" -> "An act"; "Charts, an" and "Charts, ar" -> "Charts, and"; "me tioned" (twice) -> "mentioned"; "'A act" -> "'An act"; "New-Yor" -> "New-York:" (the colon is wholly cut off in Pitt; both Library copies show it) |
+| 142 | 141 | "and have preserved" -> "and I have preserved" (the "I" is a sliver at the Pitt edge; it had been missed); "corrupted and" -> "corrupted, and"; final "with me" -> "with me," |
+| 145 | 144 | "he right way" -> "the right way"; "which s" -> "which is"; "pourd" -> "poured"; "n all" -> "in all"; "be Christ" -> "be a Christ" (the "a" had been omitted as a sliver); "nto him" -> "unto him"; "hey truly" -> "they truly"; "nd it also" -> "and it also"; "of he Holy" -> "of the Holy"; "tonement" -> "atonement"; "ign" -> "sign"; "o much" -> "so much"; "empt" -> "tempt"; "art f" -> "art of"; "ome." -> "come."; "vords" -> "words"; "e fell" -> "he fell"; "e sayeth" -> "he sayeth" |
+| 558 | 565 | "and to lie and" -> "and to lie, and" |
+| 577 | 584 | none: the words already written whole agree |
+
+**Reported, not applied:** p. 577, "wben Coriantumr" (the audit's reading of a closed-bowl b). Copy 1 prints a plain "when" with an odd final n. The Pitt letter is readable, so the rule does not allow a change; at high zoom it may be an h whose foot is closed by ink. For the owner to decide.
+
+## 6f. Close calls compared with the secondary copies
+
+On 2026-12-04 the 66 items of `review-checklist.md` that are not clipped places (§6e) were compared by eye with Library of Congress copy 1, in side-by-side crops against the Pitt scan; copy 2 was also viewed for PDF 158, 177, 212 and 587. This covers only those spots, not whole pages, and is not a collation. **No page file was changed:** none of these places is truly unreadable in Pitt.
+
+| Result | Items |
+|---|---|
+| Copy 1 supports the current reading | 58 |
+| Copy 1 shows much the same blurred or faint mark as Pitt; consistent with the current reading but adds little (PDF 157 "soul,", 230 "Amlicites;", 454 "captains,") | 3 |
+| PDF 177 folio: the last digit is blotted in all three copies; still unsettled between 3 and 8 | 1 |
+| PDF 486: copy 1 has the same odd letter as Pitt in "do your alms" (looks like "yoar"); the page file reads "your" (owner's decision) | 1 |
+| Copy 1 differs from the page file (below) | 3 |
+
+Differences, reported and not applied:
+
+| PDF p. | Page file (Pitt) | Copies 1 and 2 | Comment |
+|---|---|---|---|
+| 158 | "commandments of the Lord." at the end of the page | "Lord.—" | Pitt has a blot after the period where the others have a dash; probably the same dash, badly printed |
+| 212 | "confered" | "conferred" | Pitt clearly prints one r, with no gap where a second would be. Apparently a real difference between copies |
+| 587 | chapter summary ends "son Moroni" with no mark (owner's decision) | "son Moroni." | Pitt has a faint mark there |
+
+Among the worn letters, copy 1 also prints "rssurrection" (PDF 191), "Anti-Nephi-Lehies" (PDF 294) and "shall he called" (PDF 483).
+
+## 6g. Page-by-page comparison with copy 1: PDF 9–33
+
+On 2026-12-04 (Claude Sonnet 5.5) PDF 9–33 were compared with Library of Congress copy 1. Method: (1) the two scans were aligned automatically, and the 366 places where their ink differed were viewed side by side; (2) copy 1 was read by OCR (tesseract) and compared with the page files, also using the Pitt PDF's own text layer, and doubtful results were checked by eye. This is **not** a line-by-line human reading: a very faint or small difference could be missed. As a test, the alignment method did flag the "confered"/"conferred" difference on PDF 212.
+
+**Differences between the copies:** none found in the wording or punctuation of these pages. The places flagged were wear, inking, specks and stains.
+
+**Transcription errors found** (our scan clearly prints these, and copy 1 agrees; corrected from our scan):
+
+| PDF p. | Was | Now (as printed) |
+|---|---|---|
+| 29 | "Knowest thou the condescension of God?" | "condescention" |
+| 29 | "behold the condescen-/sion of God!" read as "condescension" | "condescention" |
+| 31 | "Thou rememberest the twelve apostles" | "remembereth" |
+| 134 | "his great condescensions" (outside the range; found by searching for the same word) | "condescentions" |
+
+All four replaced the printed form with a more usual one, and had passed the transcription, the audit and the second proofread. The other two occurrences of the word (PDF 74, 87) were checked in our scan and are printed with "s". The word comparison has only been run on PDF 9–33.
+
+## 6h. Page-by-page comparison with copy 1: PDF 34–58
+
+On 2026-12-04 (Claude Sonnet 5.5) PDF 34–58 were compared with Library of Congress copy 1 by the method of §6g. The alignment method flagged stretches that merged into 715 places, all viewed side by side on the review sheets (no page was marked as misaligned); a few were then enlarged. The word comparison reported nine hits. Those enlarged or judged on the sheets were OCR noise. This is **not** a line-by-line human reading: a very faint or small difference could be missed.
+
+**Differences between the copies:** none found in the wording or punctuation. The places flagged were wear, inking, specks, scratches and stains; where one copy had a stray mark beside a punctuation mark or at a line end (for example after "whatsoever" at the foot of PDF 51 in copy 1) it was judged a speck.
+
+**Transcription errors found:** none. No page file was changed.
+
+## 6i. Word comparison of PDF 9–592 with copy 1
+
+On 2026-12-04 (Claude Sonnet 5.5), at the owner's request, `tools/collate_words.py` was run over all of PDF 9–592. It reports a word only where the Pitt PDF's text layer and an OCR reading of copy 1 give the same word and the page file differs. It does not compare punctuation or capitals, and it misses any word that either reading does not catch, so **finding nothing on a page does not show the page is correct**. It is not the image comparison of §6g and §6h.
+
+All 86 hits were viewed in both scans, and the doubtful ones enlarged.
+
+**Transcription errors found** (both scans clearly print these; corrected from our scan):
+
+| PDF p. | Was | Now (as printed) |
+|---|---|---|
+| 83 | "Jerusalem" | "Jeresalem" (broken "Je-/resalem" at a line end) |
+| 101 | "remnant" | "remant" |
+| 148 | "feeding upon beasts of prey" | "feading" |
+| 158 | "distinguished" | "distinguised" |
+| 253 | "thou shalt receive him" | "thou shall" |
+| 272 | "temples" | "tempels" |
+| 288 | "therefore they departed" | "therefere" |
+| 318 | "stubbornness" | "stubborness" |
+| 422 | "Redeemer" | "Redemer" |
+| 435 | "treasures" | "treusures" |
+| 571 | "wherefore" | "wherfore" |
+
+All replaced the printed form with the usual one, and had passed the transcription, the audit and the second proofread. The Pitt text layer was then searched on PDF 9–592 for these printed forms; it showed no other place where one occurs and the page file lacks it. That search cannot find a form the text layer misreads.
+
+**Possible differences between the copies** (page files not changed; see `secondary-sources.md`): PDF 209, 320, 371, 417, 497, 500.
+
+The other hits were OCR noise (most often a dropped "I") or places where the page file already matches the print in both scans.
+
+## 6j. Words where only the Pitt readings disagree with the page files
+
+On 2026-12-04 (Claude Sonnet 5.5), at the owner's request, a further pass over PDF 9–592 looked for errors that §6i could not report. Places where the Pitt PDF's text layer had a different but similar word from the page file (2,781) were triaged with a second OCR reading, tesseract without its dictionary on a render of the Pitt scan: where tesseract read the page file's word (2,394) the place was **dismissed without being viewed**; the rest not already judged in §6i (357) were all viewed in the Pitt render, and the doubtful ones beside copy 1. The triage scripts were temporary and are not in `tools/`. Places where the text layer and the page file have different numbers of words, or very unlike words, were not examined. This is not a proofread.
+
+**Transcription errors found** (our scan clearly prints these; corrected from our scan):
+
+| PDF p. | Was | Now (as printed) | Copy 1 |
+|---|---|---|---|
+| 83 | "the power of the resurrection of the Holy One" (broken at a line end) | "resurection" ("resu-/rection") | "resur-/rection" |
+| 130 | "rejoice exceedingly, because of you" | "excedingly" | the same as Pitt |
+| 368 | "the twenty and second year" | "seeond" | the same as Pitt |
+
+**A real difference between the copies, PDF 83:** all three occurrences of the word on this page lack an r in the Pitt copy ("resurection", "resurection", "resu-/rection"), and copy 1 prints all three with two ("resurrection", "resurrection", "resur-/rection"). Checked on the unaligned copy 1 image. This looks like a correction made during the print run. The page file follows Pitt.
+
+The other places viewed were OCR noise from broken, faint or blotted type, clipped page edges, or places where the page file already matches the print.
+
+## 6k. Page-by-page comparison with copy 1: PDF 59–83
+
+On 2026-12-04 (Claude Sonnet 5.5) PDF 59–83 were compared with Library of Congress copy 1 by the method of §6g. On the 23 pages other than 66 and 67 the alignment method flagged 619 places, all viewed side by side on the review sheets, and the doubtful ones enlarged. **PDF 66 and 67** are faint in the Pitt scan and failed to align; they were aligned again from matching words with a temporary script (not in `tools/`), and every line of both pages was viewed with the two copies one above the other. The word comparison reported five hits, all OCR noise. Apart from PDF 66–67 this is **not** a line-by-line reading, and a very faint or small difference could be missed.
+
+**Real differences between the copies** (page files follow Pitt). Both were then checked in copy 2 as well, which agrees with copy 1:
+
+| PDF p. | Pitt | Copies 1 and 2 |
+|---|---|---|
+| 73 | "Behold, my soul deliteth in the things of the Lord" | "delighteth". The earlier "my soul deliteth in the Scriptures" on the same page is "deliteth" in all three |
+| 83 | "resurection" twice and "resu-/rection" (found in §6j) | "resurrection" twice and "resur-/rection" |
+
+Both look like corrections made during the print run.
+
+**Not changed:** on the faint PDF 66, some marks in the Pitt scan have lost their lower parts (after "his life" and "Laban" they can look like colons); the page file's semicolons agree with copy 1 and were left. Other places flagged were wear, inking, specks, stains and warping at the page edges.
+
+**Transcription errors found:** none. No page file was changed.
+
+## 6l. Page-by-page comparison with copy 1: PDF 84–108
+
+On 2026-12-04 (Claude Sonnet 5.5) PDF 84–108 were compared with Library of Congress copy 1 by the method of §6g. All pages aligned. The alignment method flagged 476 places, all viewed side by side on the review sheets, and the doubtful ones enlarged. The word comparison reported one hit (OCR noise, PDF 90). This is **not** a line-by-line reading, and a very faint or small difference could be missed.
+
+**Differences in wording between the copies:** none found.
+
+**Two small points of punctuation** (page files not changed; both checked in copy 2 as well, which agrees with copy 1; listed for the owner in `secondary-sources.md`):
+
+| PDF p. | Pitt and the page file | Copies 1 and 2 |
+|---|---|---|
+| 86 | "God is his name: And whoso knocketh" | "name." The upper mark in Pitt is small and, unlike the printer's colons, has no space before it, so it may be a speck over a period |
+| 99 | "the Lord cut / off from Israel", with only a faint speck after "cut" | a hyphen at the line end, "cut-/off" |
+
+A few other marks seen only in one scan (such as a dot after the folio "103" on PDF 107) were judged specks. The other places flagged were wear, inking, specks, stains and warping at the page edges.
+
+**Transcription errors found:** none. No page file was changed.
+
+## 6m. Page-by-page comparison with copy 1: PDF 109–133
+
+On 2026-12-04 (Claude Sonnet 5.5) PDF 109–133 were compared with Library of Congress copy 1 by the method of §6g. All pages aligned. The alignment method flagged 566 places, all viewed side by side on the review sheets, and the doubtful ones enlarged. The word comparison reported six hits; each was OCR noise or, on PDF 126, text lost at the Pitt edge (below). Because the sheets did not flag everything lost there, the gutter-side end of every line of these pages was also viewed beside copy 1 (new script `tools/collate_edges.py`). This is **not** a line-by-line reading, and a very faint or small difference could be missed. PDF 9–108 had this view afterwards (§6n).
+
+**Clipped text on PDF 126** (the right ends of about ten lines near the foot are cut off in Pitt; not listed in §6e). The page file already had the letters written whole ("the", "that", "also", "everlasting", "and I"), and they agree with copy 1. Two punctuation marks were missing or different and were changed from copy 1 (LOC image 125) under the owner's rule for clipped places; copy 2 agrees, and no trace in Pitt contradicts them:
+
+| Was | Now |
+|---|---|
+| "I speak unto you as the voice" | "I speak unto you, as the voice" |
+| "condemn you at the last day; for what" | "condemn you at the last day: for what" |
+
+**A difference between copies (not applied):** PDF 119, "saith the Lord God of Hosts: fo notwithstanding": Pitt and copy 2 print "fo"; copy 1 prints "for", with a weak r. The page file follows Pitt.
+
+**Points of punctuation** (page files not changed; listed for the owner in `secondary-sources.md`):
+
+| PDF p. | Pitt and the page file | Other copies |
+|---|---|---|
+| 110 | "and the saints; and stone them" (small upper dot, no space before it) | copies 1 and 2: "saints," |
+| 117 | "with a few stripes; and" (the same kind of mark) | copies 1 and 2: "stripes," |
+| 112 | running head: Pitt's mark after "NEPHI" looks like a comma; the page file has a period | copy 1: a period, with a speck above (copy 2 not checked) |
+
+The other places flagged were wear, inking, specks, stains and warping at the page edges. **Transcription errors found:** none apart from the two clipped-edge changes above.
+
+## 6n. Line-end view of PDF 9–108
+
+On 2026-12-04 (Claude Sonnet 5.5) the gutter-side end of every line of PDF 9–108 was viewed beside copy 1 (`tools/collate_edges.py`; the check introduced in §6m), using for PDF 66–67 the word-matched alignment of §6k. **No text cut off at the Pitt gutter was found**, and no page file was changed. A few differences in marks at line ends seen on the way (PDF 10, 22, 52, 58, 66) were enlarged: each is a speck, blot or faded mark, and the page files were left as they are. Only the gutter-side ends were viewed, not the outer, top or bottom edges.
+
+## 6o. Page-by-page comparison with copy 1: PDF 134–158
+
+- **Scope:** PDF 134–158. All pages aligned; PDF 141, flagged for an alignment check (faint in Pitt), was seen on its sheets to be aligned. The 738 flagged places on 24 review sheets and the gutter-side line ends of all 25 pages (5 sheets, `tools/collate_edges.py`) were viewed. This is not a line-by-line reading.
+- **Word comparison:** six hits (PDF 134, 144, 146, 147, 150, 156), each viewed; all OCR noise.
+- **Clipping:** the line-end view showed no new place needing a change. PDF 142 and 145 had their clipped places completed earlier (§6e).
+- **No page file was changed.**
+- **Difference between copies (not applied):** PDF 148, Pitt and copy 2 print "went obout", copy 1 prints "about". The page file follows Pitt (a printer's error, already in `printer-typos.md`). The other odd spellings looked at on that page ("dilgence", "recieve", "re-/record", "covenated", "feading") are the same in Pitt and copy 1.
+- **Punctuation question for the owner (not applied):** PDF 153, last word of the page: the page file reads "with them", as Pitt looks, where copies 1 and 2 print "them;". The Pitt margin is intact there; only a faint speck shows.
+- **Inking:** PDF 139, the last word "have" has a heavily inked e in Pitt that looks like an o; other e's on the line are filled too, copy 1 prints "have", and the page file is unchanged.
+
+## 6p. Page-by-page comparison with copy 1: PDF 159–183
+
+- **Scope:** PDF 159–183. All pages aligned. The 675 flagged places on 22 review sheets and the gutter-side line ends of all 25 pages (5 sheets) were viewed. This is not a line-by-line reading.
+- **Word comparison:** five hits (PDF 161, 162, 169, 176, 180), each viewed; all OCR noise (on PDF 176 "gift", read as "gilt" from the Pitt text layer, shows as "gift" in all three copies).
+- **No difference in wording between copies, no clipped text needing a change, and no page file changed.**
+- **Marks also viewed in copy 2** (PDF 161 "you,", 164 "behold,", 167 "therefore," and running head, 171 "made,", running heads of PDF 168, 178 and 179): small extra marks in one scan or another were judged specks or ink; the page files were left as they are.
+
+## 6q. Page-by-page comparison with copy 1: PDF 184–208
+
+- **Scope:** PDF 184–208. **PDF 197** did not align by the usual method (copy 1 is heavily foxed there); it was aligned from matching words with a temporary script (not in `tools/`) and every line was viewed with the two copies one above the other. PDF 192 was flagged for a check (many places, from faint printing in Pitt) and was seen on the sheets to be aligned. On the other 24 pages, 772 flagged places on 25 review sheets were viewed; the gutter-side line ends of all 25 pages (5 sheets) were viewed. Apart from PDF 197 and 208 this is **not** a line-by-line reading.
+- **Word comparison:** two hits (PDF 184 and 201), both viewed; OCR noise.
+- **PDF 208** was then viewed line by line in Pitt and both Library of Congress copies.
+
+**Real differences between the copies** (page file follows Pitt; copies 1 and 2 agree with each other):
+
+| PDF p. | Pitt | Copies 1 and 2 |
+|---|---|---|
+| 208 | "they built a city which they called Helam" | "a city, which" |
+| 208 | "yea in the city of Helam" | "yea, in" |
+| 208 | "which was the daughters, of the Lamanites" | "daughters of" |
+
+- **Marks also viewed in copy 2** (PDF 184, 187, 188, 191, 198, 199, 200, 203, 207 and 208): the doubtful ones in the waiting table of `secondary-sources.md` are PDF 184 ("me;") and the running head of PDF 203. The others (among them extra small marks in Pitt at "Abinadi" on PDF 184, "them," on 198, "ceremony," on 199 and "so I" on 207) were judged specks, stains or inking.
+- **No clipped text needing a change, no transcription error found, and no page file changed.**
+
+## 6r. Page-by-page comparison with copy 1: PDF 209–233
+
+- **Scope:** PDF 209–233. All 25 pages aligned. 779 flagged places on 25 review sheets were viewed, and the gutter-side line ends of all 25 pages (5 sheets). Apart from PDF 209 and 212 this is **not** a line-by-line reading.
+- **Word comparison:** eight hits (PDF 209, 212, 214, 215, 218 twice, 220, 229), all viewed. PDF 209 "tbat" is a difference between the copies (below); the others are OCR noise.
+- **PDF 209 and 212** were then viewed line by line in Pitt and both Library of Congress copies.
+
+**Real differences between the copies** (page file follows Pitt; copies 1 and 2 agree with each other):
+
+| PDF p. | Pitt | Copies 1 and 2 |
+|---|---|---|
+| 209 | "tbat they would grant" | "that" |
+| 209 | "grant nnto them" | "unto" |
+| 209 | "king of the Lananites" | "Lamanites" |
+| 209 | "a verry cunning people" | "very" |
+| 212 | "confered" (already noted in §6f) | "conferred" |
+| 227 | "punished unto death", no full stop printed | "death." |
+
+- **The comparison tool missed two of these.** "tbat" came from the word comparison of an earlier pass and "nnto" from the line-by-line view of PDF 209; neither was flagged on the review sheets, because the letters are too alike in shape. A page not read line by line can hide differences of this kind.
+- **Same side of one sheet:** PDF 208, 209 and 212 belong, with PDF 197, 200, 201, 204 and 205, to the outer forme of signature 13. This suggests that the Pitt copy has an earlier, less corrected state of that forme. The other five pages were afterwards read line by line in all three copies and show no difference (§6s).
+- **PDF 214:** the letters "sha" of "him shall" near the foot are barely printed in Pitt; the traces agree with copies 1 and 2, which print "shall", as the page file already reads.
+- **PDF 216:** the folio "122" is the same in all three copies.
+- **Marks also viewed in copy 2:** the doubtful ones are PDF 214, 215, 225 and 230 (waiting table of `secondary-sources.md`). Others, among them extra small marks in Pitt after "what" and "given" on PDF 213, "no" on 216 and "yea" on 219, were judged specks, stains or inking. Copy 2 did not align automatically on PDF 229, 231 and 233; no doubtful mark depended on it.
+- **No clipped text needing a change, no certain transcription error found, and no page file changed.** One possible omission (a mark after "day" at the foot of PDF 225) is left for the owner.
+
+## 6s. Line-by-line comparison of three copies: PDF 197, 200, 201, 204 and 205
+
+- **Why:** these are the other pages of the outer forme of signature 13, where §6q and §6r found differences on PDF 208, 209 and 212.
+- **Scope:** every printed line of the five pages, with the running heads and the signature mark "13" of PDF 197, was viewed in Pitt, copy 1 and copy 2, one above the other. PDF 197 used the word-matched alignment of §6q for copy 1. At many line ends of PDF 200 and 204 copy 2 runs into the gutter, so those rest on Pitt and copy 1. The scans were compared **with one another**; this was not a new proofread of the page files against Pitt.
+- **Result:** no difference between the copies in wording, spelling or punctuation was found. Two line-end marks that look like periods in Pitt (PDF 200 "come up," and 201 "for behold,") were enlarged and judged broken commas, as the page files read. "for the the space" on PDF 200 is in all three copies.
+- **No page file changed.**
+
+## 6t. Secondary-copy comparison of PDF 234–258
+
+- **Scope:** all 25 pages aligned with copy 1; every one of the 906 flagged places (29 sheets) and the 5 line-end sheets was viewed. Copy 2 (third witness) was used to judge the doubtful places. This was not a line-by-line reading.
+- **New word check:** `collate_words.py --differences` was added after §6r showed that the image comparison can miss letters of like shape. It reports a word where readings of **both** Library of Congress copies give the same word and it is not the page file's. It finds copy differences and also errors on which the Pitt OCR layer had "corrected" the same way we had. Most of its hits are words lost at a line end.
+- **Two transcription errors fixed** (both silent corrections of printer's errors, printed so in all three copies): PDF 244 "suffer his people according" → "acccording"; PDF 248 "would not receive me" → "reccive". Both added to `printer-typos.md`.
+- **Differences or doubtful marks, not applied** (see the waiting table in `secondary-sources.md`):
+
+| PDF p. | Pitt (page file) | Other copies |
+|---|---|---|
+| 235 | "followers of God;" | "God," in copies 1 and 2 |
+| 239 | "child of the Devil:" | copy 1 "Devil;" (copy 2 not usable there) |
+| 242 | the page file reads "it also came"; the c is filled in and looks like e | copy 1 the same; copy 2 a clear "came" |
+| 250 | "day of judgment;" | "judgment," in copies 1 and 2 |
+
+- Other marks viewed in three copies (broken commas on PDF 236, 238, 239 and 240 where the page files already read ","; specks on PDF 247, 252, 253 and 254) need no change.
+
+## 6u. Secondary-copy comparison of PDF 259–283
+
+- **Scope:** all 25 pages aligned with copy 1; every one of the 834 flagged places (27 sheets) and the 5 line-end sheets was viewed. Copy 2 (third witness) was used to judge the doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` gave four hits (PDF 264, 268, 273, 274); all are machine misreadings. No transcription error was found and no page file was changed.
+- **Limit:** copy 2 is tightly bound here and hides some gutter-side text (it would not align at all on PDF 274 and 275), so the two-copy word check is weaker on such pages.
+- **Differences between copies** (the page files follow Pitt):
+
+| PDF p. | Pitt (page file) | Copy 1 | Copy 2 |
+|---|---|---|---|
+| 279 | "And Ammon saith, This is God." | lowercase "this" | "This" |
+| 282 | "their servants, prostrate" | "prostate" | "prostrate" |
+| 283 | "the self-same thing:" | "thing," | "thing:" |
+
+- **Doubtful marks, not applied** (waiting table in `secondary-sources.md`): PDF 263 "children of men;", PDF 265 a comma-like mark after "destroy Alma" at a line end, PDF 272 "the word of God;".
+- Other marks viewed in three copies (faint marks above commas, broken commas and line-end specks on PDF 262–264, 267, 268, 273 and 278) need no change.
+
+## 6v. Secondary-copy comparison of PDF 284–308
+
+- **Scope:** all 25 pages aligned with copy 1; every one of the 1015 flagged places (32 sheets) and the 5 line-end sheets was viewed. Copy 2 (third witness) was used to judge the doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` gave one hit (PDF 296, "now" read as "new"): all three copies have the same flawed "o", and the page file's "now" stands. No transcription error was found and no page file was changed.
+- **Faint places:** on PDF 294 and 306–308 parts of the Pitt print are faint. The faintest first lines viewed on PDF 294, 306, 307 and 308 agree with the page files and copy 1; no reading was changed from another copy.
+- **Limit:** copy 2 would not align on PDF 294, 306 and 307, and its tight binding hides some gutter-side text elsewhere.
+- **Differences between copies** (the page files follow Pitt):
+
+| PDF p. | Pitt (page file) | Copy 1 | Copy 2 |
+|---|---|---|---|
+| 290 | "eternal" | "Eternal" | "eternal" |
+| 290 | "receive" (two places on adjacent lines) | "recieve" (both) | "receive" (both) |
+| 291 | "receiving his strength" | "recieving" | "receiving" |
+| 291 | "his people which was" | "hia" | "his" |
+
+- **Doubtful marks, not applied** (waiting table in `secondary-sources.md`): PDF 285 "return with him;", PDF 289 "the commandments of God:", PDF 290 "their carnal state;".
+- Other marks viewed (faint specks above commas on PDF 284, 285, 290, 291, 299 and 303, a faint upper mark by a full stop on PDF 292, 303 and 305, Pitt-only specks at line ends on PDF 286, 288 and 290, a broken "y" in "they" on PDF 295 and a stray hair across a line on PDF 300) need no change.
+
+## 6w. Secondary-copy comparison of PDF 309–333
+
+- **Scope:** all 25 pages aligned with copy 1; every one of the 584 flagged places (19 sheets) and the 5 line-end sheets was viewed. Copy 2 (third witness) was used to judge the doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` gave seven hits (PDF 310, 314, 316, 321, 322, 329); all seven were viewed in three copies and are machine misreadings or worn type. No transcription error was found and no page file was changed.
+- **Faint or blotted places:** the lower part of PDF 325 is faintly printed in Pitt, and a blot on PDF 322 covers part of "of" and "understand" on two lines. The page files agree with the copies there; nothing was changed.
+- **Difference between copies** (the page file follows Pitt):
+
+| PDF p. | Pitt (page file) | Copy 1 | Copy 2 |
+|---|---|---|---|
+| 310 | "according to thy words." | "words:" | "words." |
+
+- **Doubtful marks, not applied** (waiting table in `secondary-sources.md`): PDF 311 "And, now" and "of thyself, knowest".
+- Other marks viewed (faint specks above commas on PDF 312 and 323, a broken comma in "For behold," at the foot of PDF 332, specks in the margin or at line ends on PDF 314 and 325) need no change.
+
+## 6x. Two-copy word check of PDF 9–233
+
+- **Scope:** `collate_words.py --differences` (reports words where both Library of Congress copies read something other than the page file), which had been run only from PDF 234 on, was run over all 225 pages of PDF 9–233 after downloading the missing copy 2 images. Its page trim cut off line ends on some pages (clusters on PDF 17, 94, 110, 144, 168, 182 and 218), so a second pass was made over all 225 pages with a wider trim. The two passes gave 265 and 111 hits, 318 distinct.
+- **Viewed:** 96 places by eye, in three copies except where a copy did not align (PDF 67 was judged from Pitt alone; on PDF 197 and 229 one copy was missing from some crops). Not viewed: words merely cut short at a line end that only one pass reported, the small-capital "AND" and "NEPHI" of headings, a dropped "I", other dropped words reported by only one pass (except some on PDF 9, 11, 17, 23, 45, 54 and 191), and the differences already recorded on PDF 73, 83 and 209.
+- **One transcription error:** PDF 214 prints "and **shall** gather together my sheep" in all three copies; the page file had silently changed it to "shalt". Corrected. All 108 places where the page files read "shalt" before this fix were viewed on the Pitt scan; the other 107 print "shalt".
+- No other transcription error and no new difference between copies was found.
+- **Limits:** the check compares words only, not punctuation or capitals, and misses a place where the OCR reads a misprint as the correct word.
+
+## 6y. Secondary-copy comparison of PDF 334–358
+
+- **Scope:** all 25 pages aligned with copy 1; every one of the 746 flagged places (24 sheets) and the 5 line-end sheets was viewed. Copy 2 (third witness) was used to judge the doubtful places. PDF 341 was marked for an alignment check: its Pitt print is faint and broken, the alignment itself is good, and its places agree with copy 1. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x), because the first clipped line ends on PDF 350, 352, 354 and 356. The hits on PDF 338 ("seeond") and 340 ("restoiation") are printer's errors in all three copies that the page files already keep; the other hits viewed or reported by one pass only are machine misreadings, worn type or clipped words. No transcription error was found and no page file was changed.
+- **Differences between copies** (the page file follows Pitt):
+
+| PDF p. | Pitt (page file) | Copy 1 | Copy 2 |
+|---|---|---|---|
+| 346 | "the river Sidon" | "the River Sidon" | "river" |
+| 346 | "in the wilderness," (end of line) | "wilderness,)" (no opening parenthesis seen) | "wilderness," |
+| 347 | "the river Sidon" (first two on the page) | "River" both times | "river" |
+| 347 | "their lands and their liberty, and" | "lands, and their liberty and" | as Pitt |
+| 355 | "their armours girded about their loins" | "armors", with a wide gap before "loins" | as Pitt |
+
+- **Doubtful marks and letters, not applied** (waiting table in `secondary-sources.md`): PDF 335 "righteousness:", 346 "battle;", 350 "faith", 356 "these".
+- Other marks viewed (a hyphen-like speck after "there" at a line end on PDF 343, a stray mark under "salvation" on PDF 337, a speck between "cast" and "out" on PDF 338, a broken semicolon after "Amalickiahites" on PDF 356, damaged letters in "faithful" and "church" on PDF 349) need no change.
+
+## 6z. Secondary-copy comparison of PDF 359–383
+
+- **Scope:** all 25 pages aligned with copy 1; the 658 flagged places (21 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge the doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x); the first clipped many line ends on the even-numbered pages from PDF 366 on. The hits of the wider pass were viewed or traced to a word divided at a line end.
+- **One transcription error:** PDF 372 prints "**yieided** to the standard of liberty" (a dotted i for the l) in all three copies; the page file had silently changed it to "yielded". The Pitt l is broken but the dot is visible. Corrected and added to `printer-typos.md`. The other 31 places where the page files read "yield…" or "yiel-" were viewed on the Pitt scan and print an l.
+- No difference in wording or punctuation between copies was established on these pages.
+- **Doubtful mark, not applied** (waiting table in `secondary-sources.md`): PDF 375, a possible dot after "save they had".
+- Other marks viewed (faint specks after "army" at a line end on PDF 360 in copy 1, above the comma after "wild" on PDF 361, and after "city" at a line end on PDF 376 in Pitt; damaged letters in "ward" on PDF 367 and "Ammon" at a line end on PDF 380) need no change.
+
+## 6aa. Secondary-copy comparison of PDF 384–408
+
+- **Scope:** all 25 pages aligned with copy 1; the 570 flagged places (18 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge the doubtful places (it was marked for an alignment check on PDF 384–386 and 401). This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x); the first clipped many line ends, mostly on PDF 394, 396, 404 and 406. The hits of the wider pass were viewed and agree with the page files.
+- No transcription error was found, no difference in wording or punctuation between copies was established, and no page file was changed.
+- **Doubtful letter and mark, not applied** (waiting table in `secondary-sources.md`): PDF 396 "carried", PDF 397 "latter end;".
+- Other marks viewed (specks in Pitt between "that" and "we" on PDF 387, after "-parah" (the end of "Antiparah") at the top of PDF 391 and after "Lamanites" lower on that page, before the semicolon after "army" on PDF 392, above the period after "possessions" on PDF 396 and above the comma after "behold" on PDF 399) need no change.
+
+## 6ab. Secondary-copy comparison of PDF 409–433
+
+- **Scope:** all 25 pages aligned with copy 1 (PDF 433 only after retrying with the other copy's image cropped); the 668 flagged places (21 sheets) and the 5 line-end sheets were viewed. The left line ends of PDF 433 did not line up on the line-end sheet and were compared on the aligned page images instead. Copy 2 (third witness) was used to judge doubtful places (it aligned badly on several pages; PDF 421 and 428 were realigned, 433 could not be). This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x). The hits of the wider pass and the non-obvious ones of the first were viewed.
+- **One transcription error** (found by the word check and confirmed in all three copies): the page file had silently corrected a printer's error. Added to `printer-typos.md`.
+
+| PDF p. | Page file had | Pitt, copy 1 and copy 2 print |
+|---|---|---|
+| 430 | "go unpunished, because of their money" | "go unpunished, bacause of their money" |
+
+- No difference in wording or punctuation between copies was established.
+- **Doubtful mark and letter, not applied** (waiting table in `secondary-sources.md`): PDF 413 "them, notwithstanding"; PDF 417 "dissensious" (already listed).
+- Other places viewed need no change: PDF 412 "band" has a d with a broken ascender in all three copies; the rest are specks, stains and creases.
+
+## 6ac. Secondary-copy comparison of PDF 434–458
+
+- **Scope:** all 25 pages aligned with copy 1; the 503 flagged places (16 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge doubtful places (PDF 436 was realigned; 450 was marked for an alignment check). This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x). The first clipped many line ends. The hits of the wider pass were viewed and agree with the page files.
+- No transcription error was found, no difference in wording or punctuation between copies was established, and no page file was changed.
+- **Doubtful mark, not applied** (waiting table in `secondary-sources.md`): PDF 448 "lift him up;".
+- Other places viewed need no change: PDF 440 "And" (before "this war") has a d with a broken ascender in all three copies; Pitt has specks after "loveth" (PDF 450), "slow" (PDF 444) and "night" (PDF 457) and beside a comma on PDF 452; copy 1 has ink marks on PDF 445 and 446.
+
+## 6ad. Secondary-copy comparison of PDF 459–483
+
+- **Scope:** all 25 pages aligned with copy 1; the 648 flagged places (21 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge doubtful places (PDF 482 was realigned; 464, 465, 479 and 483 were marked for an alignment check). This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x).
+- **Transcription errors fixed (2):**
+  - PDF 466 "this people in righteonsness" (turned u; all three copies). The page file had "righteousness".
+  - PDF 476 "would not have been burned in that great city Zarahemla". The page file had "buried". Pen marks cross the first letters in the Pitt copy; the "ed" and parts of the other letters show, and copies 1 and 2 print "burned" clearly, with b and u in italic types (written `*bu*rned`).
+- **Difference between copies, not applied:** PDF 482, last line: copy 1 prints "Fathre"; Pitt and copy 2 print "Father".
+- **Doubtful marks, not applied** (waiting table in `secondary-sources.md`): PDF 466 "cut-off", PDF 476 "repent;", PDF 479 "us;".
+- Other places viewed need no change: Pitt has specks after "verily" (PDF 477), "enemies" (PDF 472), "wings" (PDF 478), "that" (PDF 467) and "whoso" (PDF 483).
+
+## 6ae. Secondary-copy comparison of PDF 484–508
+
+- **Scope:** all 25 pages aligned with copy 1; the 582 flagged places (19 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge doubtful places (PDF 495 was marked for an alignment check). This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x).
+- No transcription error was found, and no page file was changed.
+- **Differences between copies, not applied** (the page files follow Pitt; copies 1 and 2 agree with each other):
+  - PDF 487: Pitt "to morrow" (no hyphen, clean paper); copies "to-morrow".
+  - PDF 494: Pitt "he took of the break, and berak"; copies "bread".
+  - PDF 494: Pitt "unto the disciples, behold"; copies "Behold".
+  - PDF 496: Pitt "partake of my flesh, and blood"; copies "flesh and".
+  - PDF 501: Pitt "I will make thy hoops brass"; copies "hoofs".
+- "break" (PDF 494) and "hoops" (PDF 501) were added to the typo catalog.
+- **Doubtful mark, not applied** (waiting table in `secondary-sources.md`): PDF 492 "my Gospel:". The earlier questions on PDF 497 "numher" and 500 "muititude" stand; copy 2 reads as copy 1.
+- Other places viewed need no change: Pitt has specks after "say" (PDF 485), "after" (PDF 501) and "years" (PDF 508). On PDF 497 the warped copy 1 image makes "chosen." look italic; the copy 1 original is roman.
+
+## 6af. Secondary-copy comparison of PDF 509–533
+
+- **Scope:** all 25 pages aligned with copy 1; the 614 flagged places (20 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x).
+- No transcription error was found, and no page file was changed.
+- **Difference between copies, not applied:** PDF 511: Pitt "the name of Christ, which is in my name?"; copies 1 and 2 "which is my name?" (their line is spaced differently, with a smeared look in the aligned images; the raw images are clean). Added to the typo catalog.
+- **Differences in copy 1 only, not applied** (copy 2 reads as Pitt, and so do the page files):
+  - PDF 517: copy 1 lacks commas in "yea wo", "Turn all", "Gentiles from" and "abominations and", and prints "adolatrys" for "idolatries".
+  - PDF 518: "land." for "land,". PDF 520: "church which". PDF 521: "year there" and "ites and".
+  - PDF 525: copy 1 prints "mur-/derers" where Pitt and copy 2 have "rum-/derers".
+  - PDF 528: "commence" without the comma. PDF 530: "numbered" without the comma.
+  - PDF 529: "stireth" for "stirreth", "scence" for "scene", "desolation" for "Desolation".
+- Other places viewed need no change (specks in Pitt on PDF 510, 517 and 531, and ink damage).
+
+## 6ag. Secondary-copy comparison of PDF 534–558
+
+- **Scope:** all 25 pages aligned with copy 1 (PDF 557 failed with the standard settings and was aligned with the copy image reduced to 0.7); the 491 flagged places (16 sheets) and the 5 line-end sheets were viewed, and the line starts of PDF 557 were compared separately because the line-end tool could not align that page. Copy 2 (third witness) was used to judge doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x).
+- No transcription error was found, and no page file was changed.
+- **Differences between copies, not applied** (the page files follow Pitt):
+  - PDF 536: Pitt "upon the plates; but I have not. Friends I have none, for I am alone"; copies 1 and 2 "but I have not; and ore I have none". This is the largest difference in wording found so far in the comparison.
+  - PDF 539: Pitt "found spotless,"; copies "spotless;".
+  - PDF 550: Pitt "shew ro greater things"; copies "no" (noted in the typo catalog).
+- **Difference in copy 1 only:** PDF 546: copy 1 "brethren of their sins"; Pitt and copy 2 "brethern".
+- **Doubtful mark, not applied** (waiting table in `secondary-sources.md`): PDF 544 "unto me of thy seed", where Pitt has a dot after "me".
+
+## 6ah. Secondary-copy comparison of PDF 559–583
+
+- **Scope:** all 25 pages aligned with copy 1; the 504 flagged places (16 sheets) and the 5 line-end sheets were viewed. Copy 2 (third witness) was used to judge doubtful places. This was not a line-by-line reading.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x).
+- **Transcription error fixed:** PDF 580 "baptism, save they took upon them" (the page file had "save, they"). The mark after "save" on the Pitt page is an orange-brown stain, unlike the ink, and neither Library of Congress copy has a comma there.
+- **Difference between copies, not applied** (the page files follow Pitt): PDF 579: Pitt "and the elder priest did minister it"; copies 1 and 2 "the elder or priest", with the words before it set more tightly (noted in the typo catalog).
+- **Doubtful marks, not applied** (waiting table in `secondary-sources.md`): PDF 576 "had not been slain," and PDF 580 "remember him;".
+
+## 6ai. Secondary-copy comparison of PDF 584–592
+
+- **Scope:** all 9 pages aligned with copy 1; the 188 flagged places (6 sheets) and the 2 line-end sheets were viewed. Copy 2 (third witness) was used to judge doubtful places. This was not a line-by-line reading. With these pages the image comparison has covered the whole of the text, PDF 9–592.
+- **Word check:** `collate_words.py --differences` was run with its own page trim and again with a wider one (§6x).
+- No transcription error was found, no page file was changed, and no clear difference between copies was seen.
+- **Doubtful readings, not applied** (waiting table in `secondary-sources.md`): PDF 586 "unto them, and" and PDF 589 "meroy". The mark on PDF 587 after "son Moroni" was already in the table.
+
+## 6aj. The owner's decisions on the waiting readings
+
+The 51 doubtful readings collected in §6e–§6ai (the "Waiting for the owner" table of `secondary-sources.md`) were reviewed by the owner on 2026-12-10 in a page built by `tools/review/make_waiting_review.py` (the Pitt scan and both Library of Congress copies at each place, beside the page text).
+
+- **Changed (36):** PDF 86 ":" to "."; 110, 117, 184, 230, 235, 250, 263, 272, 285, 290, 346, 397, 448, 476, 479, 580 ";" to ","; 153 ";" added at the foot of the page; 158 a dash added ("Lord.—"); 215 the hyphen after "the" removed; 239 ":" to ";"; 289, 335, 492 ":" to "."; 311 the commas in "And, now" and "thyself, knowest" removed; 586 the comma after "them" removed; 587 a period added after "son Moroni"; 466 "cut-off" to "cut off"; letters: 320 "wouid" to "would", 371 "soldiers" to "soldier", 417 "dissensious" to "dissensions", 497 "numher" to "number", 500 "muititude" to "multitude", 577 "wben" to "when", 589 "meroy" to "mercy".
+- **Kept (15):** PDF 99, 112, 203, 214, 225, 242, 265, 350, 356, 375, 396, 413, 486, 544, 576.
+- Copy 2 on PDF 239, earlier not usable, was aligned for this review and prints "Devil;" like copy 1.
+- Catalog entries for the corrected readings (`numher`, `muititude`, `wben`, `wouid`, `meroy`, and the page-end "the-") were removed from `tools/make_typo_catalog.py`; `printer-typos.md` now has 163 occurrences. The combined files were rebuilt.
+- A few of these change a printed reading to the other copies' (for example "soldier," and "dissensions"), by the owner's decision; the rule for changing from another copy stays as before.
+
+### Rule change, 2026-12-10
+
+The owner revised the rule for secondary copies: the goal is the text of the 1830 edition, not of one physical copy. Where the Library of Congress copies are clearer and Pitt differs only through wear or image quality, the page files follow them; where the copies were genuinely printed differently, Pitt stays and the difference is recorded. The differences recorded in §6g–§6ai were made under the earlier, stricter rule (reported, not applied) and have not yet been re-sorted. Only the decisions in §6aj and the earlier clipped-place changes (§6e) were applied under the old rule.
+
+## 6ak. Re-sorting the recorded differences under the revised rule
+
+On 2026-12-10 the 24 places where copies 1 and 2 agreed against Pitt (§6g–§6ai: PDF 73, 83 three times, 208 three times, 209 four times, 212, 227, 487, 494 twice, 496 twice, 501, 511, 536, 539, 550, 579) were viewed in all three copies (`tools/review/make_waiting_review.py --items tools/review/difference-items.py`). Twenty-one differ in the type itself (another letter, word, or printed mark), so they are real printing differences and the page files keep Pitt. No page was changed. Three could not be sorted (PDF 227 no full stop, PDF 496 "wben", PDF 539 "spotless,") and were decided by the owner the same day: PDF 227 and 539 kept as Pitt, PDF 496 "wben" changed to "when" (wear). PDF 496 "wben" was found by this pass and had not been compared before. Where only copy 1 differs, copy 2 agrees with Pitt and nothing was changed.
 
 ## 7. Compiled text
 

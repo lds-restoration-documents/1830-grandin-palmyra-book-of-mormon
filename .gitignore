@@ -2,3 +2,4 @@ work/
 __pycache__/
 *.pdf
 .DS_Store
+sources/

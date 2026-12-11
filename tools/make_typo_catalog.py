@@ -24,7 +24,10 @@ SECTIONS = [
         ('adminster', 'administer', ''), ('adultry', 'adultery', ''), ('againt', 'against', ''), ('aginst', 'against', ''),
         ('atempt', 'attempt', ''), ('beold', 'behold', ''), ('bgan', 'began', ''), ('brethen', 'brethren', ''),
         ('changeble', 'changeable', ''), ('chid', 'child', ''), ('clowd', 'cloud', ''), ('covenated', 'covenanted', ''),
-        ('crated', 'created', ''), ('daghter', 'daughter', ''), ('deadnes', 'deadness', ''), ('destoy', 'destroy', ''),
+        ('crated', 'created', ''), ('daghter', 'daughter', ''),
+        ('excedingly', 'exceedingly', ''), ('resurection', 'resurrection', 'on PDF 83 two Library of Congress copies print "resurrection"'),
+        ('distinguised', 'distinguished', ''), ('Redemer', 'Redeemer', ''), ('stubborness', 'stubbornness', ''),
+        ('wherfore', 'wherefore', ''), ('deadnes', 'deadness', ''), ('destoy', 'destroy', ''),
         ('dilgence', 'diligence', ''), ('encirled', 'encircled', ''), ('establised', 'established', ''),
         ('expdient', 'expedient', ''), ('fait', 'faith', ''), ('fo', 'for', '"fo notwithstanding"'),
         ('hardnes', 'hardness', ''), ('higway', 'highway', ''), ('holines', 'holiness', ''), ('iniqities', 'iniquities', ''),
@@ -36,7 +39,7 @@ SECTIONS = [
         ('yourselve', 'yourselves', ''), ('bablings', 'babblings', ''), ('havgn', 'having', 'at a page break: "hav-" / "gn"'),
     ]),
     ('Letter added or doubled', [
-        ('beginnning', 'beginning', ''), ('citties', 'cities', ''), ('commannded', 'commanded', ''),
+        ('acccording', 'according', ''), ('beginnning', 'beginning', ''), ('citties', 'cities', ''), ('commannded', 'commanded', ''),
         ('commmandments', 'commandments', ''), ('continnally', 'continually', ''), ('evidencess', 'evidences', ''),
         ('fiulfilled', 'fulfilled', ''), ('iniqutity', 'iniquity', ''), ('neeeds', 'needs', ''), ('reedeemed', 'redeemed', ''),
         ('utttered', 'uttered', ''), ('verry', 'very', ''), ('againstt', 'against', '"againstt hem"'), ('wrent', 'rent', '"wrent in twain"'),
@@ -44,17 +47,21 @@ SECTIONS = [
     ]),
     ('Letters transposed', [
         ('iniqiuty', 'iniquity', ''), ('knwon', 'known', ''), ('langauge', 'language', ''), ('eigth', 'eighth', ''),
-        ('berak', 'break', ''), ('savlation', 'salvation', ''), ('Irsael', 'Israel', ''),
+        ('berak', 'break', ''), ('savlation', 'salvation', ''), ('Irsael', 'Israel', ''), ('tempels', 'temples', ''),
     ]),
     ('Wrong letter (one letter printed for another)', [
         ('aaswer', 'answer', ''), ('angles', 'ankles', '"mine angles were much swollen"'), ('af', 'of', 'in an italic chapter summary'),
-        ('babtized', 'baptized', ''), ('bebeld', 'beheld', ''), ('betweem', 'between', ''), ('exeeeding', 'exceeding', ''),
-        ('govereor', 'governor', ''), ('heen', 'been', '"heen racked"'), ('hy', 'by', '"hy the hill of Shim"'), ('meroy', 'mercy', ''),
-        ('mnltitude', 'multitude', ''), ('muititude', 'multitude', 'a dotted i for l'), ('neverthelers', 'nevertheless', ''),
+        ('babtized', 'baptized', ''), ('bacause', 'because', ''), ('bebeld', 'beheld', ''), ('betweem', 'between', ''), ('exeeeding', 'exceeding', ''),
+        ('feading', 'feeding', ''), ('Jeresalem', 'Jerusalem', '"Je-" / "resalem" at a line end'), ('therefere', 'therefore', ''), ('reccive', 'receive', ''),
+        ('treusures', 'treasures', ''), ('numhers', 'numbers', ''), 
+        ('govereor', 'governor', ''), ('heen', 'been', '"heen racked"'), (('break, and berak', 'break'), 'bread', 'both Library of Congress copies print "bread"'), ('hoops', 'hoofs', 'both Library of Congress copies print "hoofs"'), ('hy', 'by', '"hy the hill of Shim"'), 
+        ('mnltitude', 'multitude', ''),  ('neverthelers', 'nevertheless', ''),
         ('nnto', 'unto', ''), ('obout', 'about', ''), ('opon', 'upon', ''), ('peeple', 'people', ''), ('plaees', 'places', ''),
-        ('possessson', 'possession', ''), ('restoiation', 'restoration', ''), ('ro', 'no', '"shew ro greater things"'),
-        ('rumderers', 'murderers', ''), ('seeond', 'second', ''), ('tbat', 'that', ''), ('theit', 'their', ''), ('tne', 'the', ''),
-        ('wben', 'when', ''), ('whieh', 'which', ''), ('wildernsss', 'wilderness', ''), ('wouid', 'would', 'a dotted i for l'),
+        ('possessson', 'possession', ''), ('restoiation', 'restoration', ''), ('ro', 'no', '"shew ro greater things"; both Library of Congress copies print "no"'),
+        ('righteonsness', 'righteousness', 'a turned u'), ('rumderers', 'murderers', 'Library of Congress copy 1 prints "murderers"; copy 2 reads as Pitt'), (('the elder priest did', 'elder priest'), 'elder or priest', 'both Library of Congress copies print "or"'),
+    (('is in my name? for by', 'is in my name'), 'is my name', 'both Library of Congress copies lack "in"'), ('seeond', 'second', ''), ('tbat', 'that', ''), ('theit', 'their', ''), ('tne', 'the', ''),
+         ('whieh', 'which', ''), ('wildernsss', 'wilderness', ''), 
+        ('yieided', 'yielded', 'a dotted i for l'),
         ('GHAPTER', 'CHAPTER', 'a chapter heading'), ('rssurrection', 'resurrection', 'worn type; read as printed by the reviewer'),
         ('numerority', 'numerousness', 'not a word in any edition; the intended word is uncertain'),
         ('Samnel', 'Samuel', 'a name, in an italic chapter summary'), ('Lananites', 'Lamanites', 'a name'),
@@ -69,7 +76,6 @@ SECTIONS = [
     ]),
     ('Stray hyphen at a page break', [
         ('sat-', 'sat', 'whole word hyphenated at the page end ("sat-" / "pondering"); kept as printed'),
-        ('the-', 'the', 'whole word hyphenated at the page end ("the-" / "churches"); kept as printed'),
     ]),
     ('Doubled words', [
         (('for the the space', 'the the'), 'the', 'printed twice across a line break'), (('came to to pass', 'to to'), 'to', ''),
@@ -189,10 +195,10 @@ it. {total} occurrences, grouped by the kind of slip, each with its PDF page, pr
 all of these are in the page files as printed. This list leaves out spellings that were normal or intentional for the period or the edition
 (`shew`, `sayeth`, `marvellous`, `wilfully` and the like; see the end of the file). It was built from a dictionary scan of the whole text,
 triaged by hand, so it is **likely, not exhaustive**: a slip that happens to produce another real word (`he` for `be`) is only caught where it was noticed, and a few
-entries are judgment calls (marked in the notes). Some rows are worn-type readings (`wouid`, `wben`): the scan shows a letter that looks like the printed one, which the
-audits kept as printed. Names are listed only where a variant sits next to a much more frequent spelling of the same name; whether such a variant is a typo or a deliberate spelling is not always certain.
+entries are judgment calls (marked in the notes). Worn-type readings that looked like errors (`wouid`, `wben`, `muititude`, `numher`, `meroy`) are not listed: the owner's review decided them
+as ordinary letters. Names are listed only where a variant sits next to a much more frequent spelling of the same name; whether such a variant is a typo or a deliberate spelling is not always certain.
 
-**Checked against the scan.** Every form below was compared with the scanned page at standard size (no zoom) by a separate pass: all were found printed as listed. Three could not be settled at that size and rest on the earlier zoomed audits: `utttered` (three t's, p. 499) and `wben` (a closed-bowl b, p. 577) were settled at zoom by the audits, and `Mulok` (p. 211) is the closest of the names to a worn-type reading.
+**Checked against the scan.** Every form below was compared with the scanned page at standard size (no zoom) by a separate pass: all were found printed as listed. Two could not be settled at that size and rest on the earlier zoomed audits: `utttered` (three t's, p. 499) was settled at zoom by the audits, and `Mulok` (p. 211) is the closest of the names to a worn-type reading.
 
 Generated by `tools/make_typo_catalog.py` from the live text, so page numbers and contexts stay current if the pages are edited.
 """

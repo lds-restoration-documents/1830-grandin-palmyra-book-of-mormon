@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Readings waiting for a decision</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1d1b17;--mut:#6b665c;--card:#fff;--line:#ddd7c9;--acc:#7a3b12;--mark:#ffe27a;--ok:#2b6b3a;--chg:#8a4b00}
+@media(prefers-color-scheme:dark){:root{--bg:#171512;--fg:#ece7dc;--mut:#a39d8f;--card:#201d19;--line:#3a352d;--acc:#e0a16a;--mark:#6b5300;--ok:#7bc58c;--chg:#e6b35c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif;height:100vh;display:flex;flex-direction:column}
+header{padding:8px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+h1{font-size:16px;margin:0}.sp{flex:1}.mut{color:var(--mut)}
+button,select,input,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+button{cursor:pointer}button:hover{border-color:var(--acc)}button.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+main{flex:1;display:grid;grid-template-columns:190px minmax(0,3fr) minmax(0,2fr);min-height:0}
+main>*{overflow:auto;min-height:0}
+#list{border-right:1px solid var(--line);font-size:13px}
+#list div{padding:6px 10px;border-bottom:1px solid var(--line);cursor:pointer}
+#list div.cur{outline:2px solid var(--acc);outline-offset:-2px;background:var(--card)}
+#list .keep{color:var(--ok)}#list .change{color:var(--chg)}
+#left{padding:12px 16px}
+#right{border-left:1px solid var(--line);padding:12px 18px;font:17px/1.65 Georgia,serif;white-space:pre-wrap}
+mark{background:var(--mark);color:inherit;padding:1px 2px;border-radius:3px;outline:2px solid var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:12px}
+.zooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+figure{margin:0}figcaption{font-size:12px;color:var(--mut);margin-bottom:2px}
+img{display:block;width:100%;cursor:zoom-in;border:1px solid var(--line);border-radius:4px}
+.strips figure{margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:14px;white-space:pre-wrap}
+kbd{font-size:11px;opacity:.7;margin-left:6px}
+dialog{width:min(760px,94vw);background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:10px}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+#out{width:100%;height:50vh;font:13px/1.5 ui-monospace,Menlo,monospace}
+@media(max-width:1000px){body{height:auto}main{display:block}#list{max-height:170px;border-bottom:1px solid var(--line)}#right{border-left:0}.zooms{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Readings waiting for a decision</h1>
+  <span id="count" class="mut"></span>
+  <span class="sp"></span>
+  <select id="filter"><option value="all">All items</option><option value="open">Undecided only</option></select>
+  <button id="export" class="on">Export decisions</button>
+</header>
+<main>
+  <nav id="list"></nav>
+  <section id="left"></section>
+  <section id="right"></section>
+</main>
+<dialog id="dlg">
+  <p>Copy this and paste it back into the chat. <span id="copied" class="mut"></span></p>
+  <textarea id="out" readonly></textarea>
+  <div class="row"><button id="copy" class="on">Copy to clipboard</button><button id="close">Close</button></div>
+</dialog>
+<script>
+const ITEMS=/*ITEMS*/[];
+const STORE='bom1830-waiting-review';
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(STORE))||{}}catch(e){}
+let cur=0;
+// A saved decision counts only while the question is about the same text.
+const dec=i=>{const d=saved[i.key];return d&&d.context===i.context?d:{}};
+const decided=i=>dec(i).choice!==undefined;
+function store(i,patch){saved[i.key]={...dec(i),...patch,context:i.context};try{localStorage.setItem(STORE,JSON.stringify(saved))}catch(e){$('#count').textContent='Not saved in this browser: export before closing'}}
+const show=v=>v===''?'(nothing)':v===' '?'(a space)':v;
+const kind=i=>{const d=dec(i);return d.choice===undefined?'':d.choice==='later'?'':d.choice===i.current?'keep':'change'};
+const status=i=>{const d=dec(i);return d.choice===undefined?'':d.choice==='later'?'left open':d.choice===i.current?'keep':'→ '+show(d.choice)};
+const visible=()=>ITEMS.map((_,n)=>n).filter(n=>$('#filter').value==='all'||!decided(ITEMS[n])||n===cur);
+
+function list(){
+  $('#count').textContent=ITEMS.filter(kind).length+' of '+ITEMS.length+' decided';
+  $('#list').innerHTML=visible().map(n=>{const i=ITEMS[n];return `<div data-n="${n}" class="${n===cur?'cur':''}">${n+1}. PDF ${i.page}<br><span class="${kind(i)}">${esc(status(i))||'<span class="mut">undecided</span>'}</span></div>`}).join('');
+  document.querySelectorAll('#list div').forEach(d=>d.onclick=()=>open_(+d.dataset.n));
+  const c=$('#list .cur');if(c)c.scrollIntoView({block:'nearest'});
+}
+function text(){
+  const i=ITEMS[cur],d=dec(i),v=d.choice===undefined||d.choice==='later'?i.current:d.choice;
+  $('#right').innerHTML=esc(i.before)+`<mark id="here">${esc(v)||'&#8248;'}</mark>`+esc(i.after);
+  const m=$('#here'),r=$('#right');r.scrollTop+=m.getBoundingClientRect().top-r.getBoundingClientRect().top-r.clientHeight/3;
+}
+function open_(n){
+  cur=n;const i=ITEMS[n],d=dec(i);
+  const names=['Pittsburgh (the text follows this)','Library of Congress copy 1','Library of Congress copy 2'];
+  const custom=d.choice!==undefined&&d.choice!=='later'&&!i.options.includes(d.choice);
+  const fig=(src,k)=>`<figure><figcaption>${names[k]}</figcaption><img src="${src}" alt="${names[k]}"></figure>`;
+  $('#left').innerHTML=`
+  <div class="card"><b>${n+1} of ${ITEMS.length} · PDF page ${i.page}</b> <span class="mut">(printed ${i.page-4})</span><br>${esc(i.question)}<br>
+  <span class="mut">In the page file:</span> <code>${esc(i.context)}</code></div>
+  <div class="zooms">${i.zoom.map(fig).join('')}</div>
+  <div class="row">${i.options.map((o,k)=>`<button data-k="${k}" class="${d.choice===o?'on':''}">${k?'Change to':'Keep'} <code>${esc(show(o))}</code><kbd>${k+1}</kbd></button>`).join('')}
+  <button id="later" class="${d.choice==='later'?'on':''}">Leave open<kbd>0</kbd></button></div>
+  <div class="row"><input id="other" placeholder="Other reading for the [[ ]] part" value="${custom?esc(d.choice):''}"><input id="note" placeholder="Note (optional)" value="${esc(d.note||'')}" style="flex:1;min-width:180px"></div>
+  <div class="row"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+  <div class="strips">${i.strips.map(fig).join('')}</div>
+  <p><a href="${i.whole}" target="_blank" style="color:var(--acc)">Open the whole Pittsburgh page</a></p>`;
+  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>choose(i.options[+b.dataset.k]));
+  $('#later').onclick=()=>choose('later');
+  $('#other').onchange=e=>{if(e.target.value!==''){store(i,{choice:e.target.value});open_(cur)}};
+  $('#note').oninput=e=>store(i,{note:e.target.value});
+  $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+  document.querySelectorAll('#left img').forEach(m=>m.onclick=()=>window.open(m.getAttribute('src')));
+  $('#left').scrollTop=0;list();text();
+}
+function choose(v){store(ITEMS[cur],{choice:v});open_(cur)}
+function step(d){const v=visible(),k=v.indexOf(cur)+d;if(v[k]!==undefined)open_(v[k])}
+function report(){
+  const q=JSON.stringify,lines=[],open=[];
+  ITEMS.forEach((i,n)=>{const d=dec(i),note=d.note?' note='+q(d.note):'';
+    if(d.choice===undefined||d.choice==='later'){if(d.note||d.choice)lines.push(`${n+1}. PDF ${i.page} OPEN ${q(i.context)}${note}`);else open.push(n+1);return}
+    lines.push(`${n+1}. PDF ${i.page} ${d.choice===i.current?'KEEP':'CHANGE [['+q(i.current)+' -> '+q(d.choice)+']]'} in ${q(i.context)}${note}`)});
+  const all=Object.values(ITEMS).filter(i=>kind(i));
+  return ['Decisions on the "Waiting for the owner" readings',
+    `${all.filter(i=>kind(i)==='keep').length} keep, ${all.filter(i=>kind(i)==='change').length} change, ${ITEMS.length-all.length} open`,'',...lines,
+    ...(open.length?['','Not looked at: '+open.join(', ')]:[])].join('\n');
+}
+$('#export').onclick=()=>{$('#out').value=report();$('#copied').textContent='';$('#dlg').showModal()};
+$('#close').onclick=()=>$('#dlg').close();
+$('#copy').onclick=async()=>{const t=$('#out');let ok=false;
+  try{await navigator.clipboard.writeText(t.value);ok=true}catch(e){t.select();ok=document.execCommand('copy')}
+  $('#copied').textContent=ok?'Copied.':'Select the text and copy it by hand.'};
+$('#filter').onchange=list;
+document.addEventListener('keydown',e=>{
+  if($('#dlg').open||e.metaKey||e.ctrlKey||e.altKey||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;
+  const i=ITEMS[cur],k=+e.key;
+  if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);
+  else if(e.key==='0')choose('later');else if(k>=1&&k<=i.options.length)choose(i.options[k-1]);
+});
+open_(Math.max(0,ITEMS.findIndex(i=>!decided(i))));
+</script>
+</body>
+</html>

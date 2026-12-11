@@ -33,12 +33,30 @@ The scripts and instructions used to produce the files in this repository. The p
 - Differences from the Phinney tooling: single-column pages (two crops, not four), no verses, no marginal notes, no reference letters,
   no tables-specific or Apocrypha logic.
 
+## Secondary scans
+
+For checking doubtful places against other copies (see `../secondary-sources.md`, which also gives the rule for when a page file may be changed from one):
+
+- `fetch_secondary.py` (standard library only) downloads Library of Congress page images into `../sources/` (gitignored; all of copy 1 is about 1.3 GB). It resumes, and stops if the server refuses or rate-limits.
+- `render_secondary.py` (needs `pillow` with JPEG 2000 support) cuts downloaded images into overview, top and bottom crops in `../work/secondary/copy<N>/`, named by **our** PDF page numbers.
+- `secondary.py` holds their shared helpers; `secondary-map.json` maps our PDF page numbers to the Library's image numbers.
+- Comparing whole pages (needs the packages in `requirements-collate.txt`; procedure in `../secondary-sources.md`):
+  `collate_images.py` aligns a Library page to the scan and makes review sheets of the places where the ink differs;
+  `collate_words.py` (also needs the `tesseract` program) lists words where the page files disagree with machine readings of both scans (with `--differences`, words that readings of both Library of Congress copies give differently from the page file);
+  `collate_edges.py` shows each line's gutter-side end from both scans, where lost text is not always flagged;
+  `collate_crops.py` shows chosen words from both scans. Output goes to `../work/collate/`. All hits are leads to be judged by eye.
+
 ## Review app
 
 `review/review_app.py` (standard library only; `pypdfium2` and `pillow` are needed to show the scan) is a small local web app for working
 through `../../review-checklist.md`: it shows each item beside the scan, lets you confirm it, edit the text on the spot or skip it,
 saves your decisions to `../../review-decisions.json`, and can rebuild the three combined files. Run `python3 tools/review/review_app.py`
-and open http://127.0.0.1:8765. `proofread-spec.md` and `audit-spec.md` are the instructions the proofreading and auditing agents followed.
+and open http://127.0.0.1:8765.
+
+`review/make_waiting_review.py` (needs the packages in `requirements-collate.txt`, the scan PDF and both Library copies) builds
+`../../work/waiting-review/index.html`, a page for deciding the "Waiting for the owner" readings of `../../secondary-sources.md`:
+the three scans at each place beside the page text, with the decisions exported as text. It changes no file. When that table changes,
+update `review/waiting-items.py` to match. `proofread-spec.md` and `audit-spec.md` are the instructions the proofreading and auditing agents followed.
 
 ## Typo catalog
 

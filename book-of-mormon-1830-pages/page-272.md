@@ -1,7 +1,7 @@
 <!-- PDF page 272 -->
 **Header:** 268 | BOOK OF ALMA.
 
-And Alma and Amulek went forth preaching repentance unto the people in their temples, and in their sanctuaries, and also in their synagogues, which was built after the manner of the Jews. And as many as would hear their words, unto them they did impart the word of God; without any respects of persons continually. And thus did Alma and Amulek go forth, and also many more which had been chosen for the work, to preach the word throughout all the land. And the establishment of the Church became general throughout the land, in all the region round about, among all the people of the Nephites.
+And Alma and Amulek went forth preaching repentance unto the people in their tempels, and in their sanctuaries, and also in their synagogues, which was built after the manner of the Jews. And as many as would hear their words, unto them they did impart the word of God, without any respects of persons continually. And thus did Alma and Amulek go forth, and also many more which had been chosen for the work, to preach the word throughout all the land. And the establishment of the Church became general throughout the land, in all the region round about, among all the people of the Nephites.
 
 And there was no inequality among them, for the Lord did pour out his spirit on all the face of the land, for to prepare the minds of the children of men, or to prepare their hearts to recieve the word which should be taught among them at the time of his coming, that they might not be hardened against the word, that they might not be unbelieving, and go on to destruction, but that they might recieve the word with joy, and as a branch be grafted into the true vine, that they might enter into the rest of the Lord their God.
 

@@ -26,7 +26,8 @@ If the crops are too small to settle a doubtful spot, re-render the page larger:
    - line-end hyphenations not joined, or compound hyphens wrongly joined.
 3. For every discrepancy, edit the page file (minimal change, never rewrite the whole file) so it matches the scan exactly.
    If the scan is genuinely unreadable at that spot, leave the existing reading and make sure it carries an
-   `<!-- uncertain: ... -->` comment (add one if missing). Do not add uncertain comments to readings you can read clearly.
+   `<!-- uncertain: ... -->` comment (add one if missing). Where there is no existing reading to keep, mark it `◊` per unreadable
+   letter or character, or `[illegible]` for a whole word (see the transcription spec). Do not add uncertain comments to readings you can read clearly.
    Do NOT fix real errors by "improving" them: if the scan prints "assemby", the file must say "assemby".
    Keep existing uncertain/layout comments unless you verified them and they are now wrong.
 4. If a change log was requested, append an entry after each page: `## Page NNN`, then either `- no changes` or one line per

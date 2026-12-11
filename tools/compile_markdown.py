@@ -28,8 +28,8 @@ translator: Joseph Smith Jr.
 publisher: E. B. Grandin
 place: Palmyra, N.Y.
 publication_year: 1830
-source_scan: https://archive.org/details/book-of-mormon-1830 (copy owned by the University of Pittsburgh, Darlington Memorial Library)
-transcription_method: AI-assisted transcription from page images (Claude Sonnet 5.5); one audit and one blind AI proofread of every page; owner review of 76 close calls; no full human proofread
+source_scan: https://archive.org/details/book-of-mormon-1830 (copy owned by the University of Pittsburgh, Darlington Memorial Library), checked against two Library of Congress copies of the same edition
+transcription_method: AI-assisted transcription from page images (Claude Sonnet 5.5); one audit and one blind AI proofread of every page; owner review of 76 close calls; doubtful places compared with two Library of Congress copies and decided by the owner; no full human proofread
 repository: https://github.com/lds-restoration-documents/1830-grandin-palmyra-book-of-mormon
 version: "{version}"
 ---
