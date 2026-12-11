@@ -54,12 +54,12 @@ See `tools/transcription-spec.md`. In short: one file per PDF page starting `<!-
 Final totals (598 pages; compiled Markdown about 273,400 words, plain text about 270,900, sparse about 269,600 (title page + text); 1 Nephi I–VII, 2 Nephi I–XV, Jacob I–V, Enos, Jarom, Omni, Words of Mormon I, Mosiah I–XIII, Alma I–XXX, Helaman I–V, Nephi I–XIV, Nephi (second) I, Mormon I–IV, Ether I–VI, Moroni I–IX):
 
 - `uncertain` comments: 0 (the last ten, pp. 146, 247, 294, 486, 524, 528, 538, 564, 585 and 587, were resolved by the owner's review; ten others were settled earlier by the proofread and the comma/period sweep)
-- `◊` (illegible letter or character) marks: 0
+- `◊` (illegible letter or character) marks: 1 (p. 177, last digit of the folio)
 - `[illegible]` (illegible word) marks: 0 (p. 6 is cropped by the scan edge and written as fragments, not marked)
 - Other explanatory comments: 130 (dinkus rules, layout, bookplate/endpaper/notice descriptions, hyphen notes, ornament notes, edge-trim notes)
 - Pages with a Footer line: 73
 
-`◊` and `[illegible]` marks: none in the whole book. A by-section table has not been generated.
+`◊` and `[illegible]` marks: one `◊` (p. 177 folio, "17◊": blotted in all three copies, so not filled in from the page sequence); no `[illegible]`. A by-section table has not been generated.
 
 ## 5. Per-page log
 
