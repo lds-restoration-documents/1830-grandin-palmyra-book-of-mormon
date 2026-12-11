@@ -7,7 +7,7 @@ publication_year: 1830
 source_scan: https://archive.org/details/book-of-mormon-1830 (copy owned by the University of Pittsburgh, Darlington Memorial Library), checked against two Library of Congress copies of the same edition
 transcription_method: AI-assisted transcription from page images (Claude Sonnet 5.5); one audit and one blind AI proofread of every page; owner review of 76 close calls; doubtful places compared with two Library of Congress copies and decided by the owner; no full human proofread
 repository: https://github.com/lds-restoration-documents/1830-grandin-palmyra-book-of-mormon
-version: "v1.1.0 (2026-12-10, e7dfdde)"
+version: "v1.1.0 (2026-12-11, c40a40f)"
 ---
 
 <!-- page 002 -->
