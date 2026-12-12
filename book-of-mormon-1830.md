@@ -7,22 +7,8 @@ publication_year: 1830
 source_scan: https://archive.org/details/book-of-mormon-1830 (copy owned by the University of Pittsburgh, Darlington Memorial Library), checked against two Library of Congress copies of the same edition
 transcription_method: AI-assisted transcription from page images (Claude Sonnet 5.5); one audit and one blind AI proofread of every page; owner review of 76 close calls; doubtful places compared with two Library of Congress copies and decided by the owner; no full human proofread
 repository: https://github.com/lds-restoration-documents/1830-grandin-palmyra-book-of-mormon
-version: "v1.1.0 (2026-12-11, c40a40f)"
+version: "v1.1.0 (2026-12-12, c40a40f)"
 ---
-
-<!-- page 002 -->
-
-UNIVERSITY OF PITTSBURGH
-
-Darlington Memorial Library
-
-<!-- page 004 -->
-
-Digitized by the Internet Archive
-in 2010 with funding from
-University of Pittsburgh Library System
-
-http://www.archive.org/details/bookofmormonacco1830smit
 
 <!-- page 005 -->
 
@@ -2842,14 +2828,3 @@ HIRAM PAGE,<br>
 JOSEPH SMITH, Sen.<br>
 HYRUM SMITH,<br>
 SAMUEL H. SMITH.
-
-<!-- page 597 -->
-
-Smith: Book of Mormon
-1830
-
-Received: Bound in ½ black goat; front and back covers detached, spine loose.
-
-Treatment: Textblock reinforced with stab-joint endsheets; a 50/50 mixture of methyl cellulose and Jade 403 adhesives used against textblock.
-
-The Bookbinder 1982
