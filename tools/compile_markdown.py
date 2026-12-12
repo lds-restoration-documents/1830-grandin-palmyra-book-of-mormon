@@ -77,11 +77,18 @@ def clean_page(t):
     return t
 
 
+# PDF pages added to this one copy after 1830 (library bookplate, Internet Archive notice, conservation
+# record): transcribed in the page files, left out of the combined text.
+SKIP_PAGES = {2, 4, 597}
+
+
 def compile_pages(files):
     out = []
     joined = 0
     for f in files:
         n = int(f[-6:-3])
+        if n in SKIP_PAGES:
+            continue
         raw = open(f, encoding='utf-8').read()
         t = clean_page(raw)
         if not t.strip():
